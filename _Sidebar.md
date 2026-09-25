@@ -15,3 +15,9 @@
 **Project**
 - [Contributing](Contributing)
 - [Known Issues](Known-Issues)
+
+**Legal & Credits**
+- [Privacy Policy](Privacy-Policy)
+- [Terms of Service](Terms-of-Service)
+- [Developer Credits](Developer-Credits)
+
